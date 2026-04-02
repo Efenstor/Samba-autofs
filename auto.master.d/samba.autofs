@@ -1,0 +1,3 @@
+# Don't forget to install cifs-utils, otherwise it won't work!
+
+/home/user/Samba /etc/auto.master.d/samba.shares --timeout=30 --ghost

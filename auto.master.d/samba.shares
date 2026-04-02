@@ -1,0 +1,4 @@
+# Don't forget to install cifs-utils, otherwise it won't work!
+
+COMPUTER-shared -fstype=cifs,rw,credentials=/etc/auto.master.d/user.credentials,iocharset=utf8,uid=1000,gid=1000 ://192.168.0.100/shared
+
